@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хадаг — Ёслолын цахим урилга</title>
+<meta name="description" content="Гэрлэх ёслол, үсний найрын цахим урилгаа сонгож, өөрийн нэрээр үзээрэй.">
+<meta name="theme-color" content="#fbf7ee">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Хадаг">
+<meta property="og:title" content="Хадаг — Ёслолын цахим урилга">
+<meta property="og:description" content="Гэрлэх ёслол, үсний найрын цахим урилгаа сонгож, өөрийн нэрээр үзээрэй.">
+<meta property="og:url" content="https://ghostshdee.github.io/khadag/">
+<meta property="og:image" content="https://ghostshdee.github.io/khadag/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Хадаг — ёслолын цахим урилга: гэрлэх ёслол, үсний найрын хоёр загвар">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23094692'/%3E%3Cpath d='M3 10Q20 20 37 10V24Q20 35 3 24Z' fill='%237accff'/%3E%3Cpath d='M4 13Q20 23 36 13M4 22Q20 32 36 22' stroke='%23ffe3a0' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,500;1,500&amp;display=swap">
+<script>
+const CONFIG = {
+  title:"Хадаг", subtitle:"Ёслолын цахим урилга",
+  cards:[
+    {path:"hurim/", title:"Гэрлэх ёслол", fields:["Эхний нэр", "Хоёр дахь нэр"], limit:24},
+    {path:"sevleg/", title:"Үсний найр", fields:["Хүүхдийн нэр", "Эцэг, эхийн нэр (заавал биш)"], limit:32}
+  ],
+  order:"Хэрхэн захиалах",
+  details:"Загвараа сонгоод Докайд нэр, ёслолын өдөр, цаг, байршлаа илгээгээрэй.",
+  contact:"Докайтай холбогдох", url:"https://ghostshdee.github.io/"
+};
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--serif:"Noto Serif",Georgia,"Times New Roman",serif;--gold:#bb8b46;--paper:#fffcf5;--blue:#153762;--wine:#711b2b}
+body{margin:0;font:16px/1.6 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,p,figure,fieldset{margin:0}
+h1,h2,h3{font:500 1.7rem/1.3 var(--serif)}
+button,input,textarea{font:inherit;color:inherit}
+a,button{color:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+button,fieldset{border:0;background:none;padding:0;min-width:0}
+:focus-visible{outline:3px solid #329deb;outline-offset:3px}
+[hidden]{display:none!important}
+svg{display:block;pointer-events:none}
+.defs{position:absolute;width:0;height:0}
+.rule{display:flex;justify-content:center;align-items:center;gap:12px;color:var(--gold)}
+.rule:before,.rule:after{content:"";width:72px;height:1px;background:linear-gradient(90deg,transparent,currentColor)}
+.rule:after{transform:scaleX(-1)}
+.rule svg{width:34px;height:34px}
+.frame{position:absolute;inset:13px;color:#efcc83;pointer-events:none;border:1px solid #e4c1856b;border-radius:9px}
+.frame svg{position:absolute;width:36px;height:36px;left:-4px;top:-4px}
+.frame svg:nth-child(even){left:auto;right:-4px;transform:scaleX(-1)}
+.frame svg:nth-child(n+3){top:auto;bottom:-4px;transform:scaleY(-1)}
+.frame svg:last-child{transform:scale(-1)}
+.btn{min-height:48px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:10px 17px;font-weight:600;font-size:15px;transition:transform .2s,box-shadow .2s}
+.btn svg{width:18px;height:18px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 5px 13px #2012021f}
+.btn:active{transform:scale(.98)}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+@keyframes glow{to{opacity:.45}}
+.silk{position:absolute;left:0;top:0;width:calc(50% - 145px);height:100%;max-width:880px;overflow:visible;animation:flow 7s ease-in-out alternate infinite;transform-origin:0 0}
+.silk.right{left:auto;right:0;transform-origin:100% 0}
+@keyframes flow{to{transform:translateY(-6px) scaleY(1.055)}}
+@media(max-width:740px){.silk{width:calc(50% - 77px);height:44%;top:0}}
+.wine{background:radial-gradient(ellipse at 50% 42%,#a23b47 0,#77192d 48%,#410c19 100%);color:#ffe7b1}
+.envelope{width:48%;aspect-ratio:1.57;position:relative;display:block;background:#c49861;border-radius:5px;box-shadow:0 20px 30px -6px #25030f99,0 3px 7px #20000055;perspective:850px;container-type:inline-size}
+.envelope>i,.lid:before,.envelope:after{position:absolute;inset:0;border-radius:inherit;content:""}
+.envelope .letter{inset:4%;background:linear-gradient(125deg,#fff8e3,#ffeac7);box-shadow:inset 0 0 0 5px #fff9eb,inset 0 0 0 6px #cf9d60}
+.pocket{background:linear-gradient(135deg,#f6dfbc,#fff8e7 38%,#d6b888 50%,#f6e6cb 61%,#fff5e3);clip-path:polygon(0 0,50% 53%,100% 0,100% 100%,0 100%)}
+.envelope:after{background:linear-gradient(10deg,#edd4ae,#fff7e6 42%,#d7b485);clip-path:polygon(0 100%,50% 38%,100% 100%)}
+.lid{clip-path:polygon(0 0,100% 0,100% 2%,53% 60%,50% 61%,47% 60%,0 2%);background:linear-gradient(110deg,#be8c40,#fff2bd,#ab7026);transform-origin:top;z-index:2}
+.lid:before{clip-path:inherit;transform:translateY(-2%);background:linear-gradient(165deg,#fff8e9 5%,#f5e7cd 35%,#e2bf8a 70%)}
+.seal{position:absolute;display:grid;place-items:center;width:24%;aspect-ratio:1;left:38%;top:35%;z-index:3;border-radius:47% 53% 51% 47%;color:#75410f;background:linear-gradient(138deg,#c48223,#fff2a3 24%,#bd7927 55%,#ffdc81 81%,#a26119);box-shadow:0 5px 8px #5528076b,inset 0 0 0 1px #e9c16d}
+.seal:before{content:"";position:absolute;inset:7%;border-radius:50%;background:linear-gradient(140deg,#bc731b,#ffe897 43%,#c08a34 83%);box-shadow:inset 1px 1px 3px #835016,0 1px 1px #fff4ad}
+.seal:after{content:"";position:absolute;inset:13%;border-radius:50%;border:1px dotted #905810}
+.seal svg,.seal b{position:relative;width:62%;font:italic 500 6cqw var(--serif);text-shadow:0 1px 0 #f8e9a1}
+.sprig{position:absolute;width:100%;height:100%;inset:0;color:#f4cb85}
+.night{background:radial-gradient(ellipse at 50% 92%,#5379a6 0%,#233e6c 31%,#101e41 65%,#060e26);color:#fdd691}
+.stars,.beam,.beam:before,.beam:after{position:absolute;pointer-events:none}
+.stars,.beam{inset:0}
+.stars{background-image:radial-gradient(1px 1px at 15% 12%,#fffaea,transparent),radial-gradient(1.5px 1.5px at 60% 64%,white,transparent),radial-gradient(1px 1px at 89% 51%,#fff9e1,transparent),radial-gradient(1px 1px at 73% 36%,#fff,transparent);background-size:73px 71px,119px 127px,103px 101px,47px 49px;animation:glow 3s ease-in-out infinite alternate}
+.range{position:absolute;inset:auto 0 0;width:100%;height:50%}
+.beam{height:45%;display:flex;justify-content:center;align-items:flex-end}
+.beam:before{content:"";height:100%;width:1px;background:linear-gradient(transparent,#ffdc97);box-shadow:0 0 8px #ffd680;left:50%;top:0;transform-origin:top}
+.beam:after{content:"";border-radius:50%;background:radial-gradient(closest-side,#fff3bfb3, #ffbe4d42 35%,transparent 100%);width:140px;height:140px;bottom:-70px;animation:glow 2s ease-in-out alternate infinite}
+.beam svg{width:70px;height:84px;transform:translateY(50%);position:relative;color:#ffdf95}
+.moon{position:absolute;width:10%;top:17%;right:17%;filter:drop-shadow(0 0 12px #f8d69970)}
+
+body{background:radial-gradient(ellipse at top,#fffef8,#fbf6ec 68%,#f3ecde);text-align:center;color:var(--blue);min-height:100vh}
+header{height:208px;display:grid;place-content:center;position:relative;overflow:hidden}
+header .rule svg{width:29px;height:29px}
+h1{font:italic 500 clamp(59px,12vw,86px)/1.22 var(--serif);letter-spacing:-.055em;padding:0 .2em .09em 0;color:#133968}
+header p{font:500 clamp(16px,3.8vw,21px) var(--serif);letter-spacing:.03em}
+main{width:min(1020px,91%);margin:0 auto}
+.collection{display:grid;gap:24px;max-width:490px;margin:auto}
+article{min-width:0;background:var(--paper);border:1px solid #dccdb5;box-shadow:0 3px 7px #4528100a,0 15px 42px -10px #45281020;border-radius:21px;overflow:hidden;animation:rise .65s ease-out backwards;--accent:var(--wine)}
+article:nth-child(2){--accent:var(--blue);animation-delay:.12s}
+.scene{display:grid;place-items:center;aspect-ratio:1.78;isolation:isolate;position:relative;overflow:hidden}
+.scene .envelope{transition:transform .4s}
+.scene .seal{grid-template-columns:100%;grid-template-rows:100%}
+.scene:hover .envelope{transform:translateY(-4px) rotate(-2deg)}
+.scene .frame{inset:10px}
+h2{color:var(--accent);font-size:clamp(26px,4vw,34px);margin:19px 0 17px}
+.actions{display:flex;gap:9px;justify-content:center;margin:0 12px 23px}
+.actions .btn{font-size:14px;padding:10px 12px;gap:6px}
+.actions a{background:var(--accent);color:var(--paper);min-width:28%}
+.actions button{border:1px solid #d6c6aa;color:var(--accent)}
+.order{margin:43px auto 0;padding:0 0 56px;max-width:500px}
+.order h2{font-size:26px;margin:14px 0 9px}
+.order p{color:#575349;text-wrap:balance}
+.order a{margin-top:14px;border-bottom:1px solid #b38a51;border-radius:0}
+.order a svg{transform:rotate(-40deg)}
+dialog{border:1px solid #ddc9a8;background:var(--paper);width:min(400px,92vw);padding:28px 22px;color:inherit;border-radius:18px;text-align:left}
+dialog::backdrop{background:#10203cb3}
+dialog h2{text-align:center;font-size:25px;margin-top:5px}
+dialog label{display:block;margin:16px 0;font-size:14px}
+dialog input{display:block;width:100%;margin-top:5px;background:white;border:1px solid #bdaf9e;border-radius:8px;padding:10px;font-size:16px}
+dialog form>div{display:flex;justify-content:space-between;gap:6px;margin-top:23px}
+dialog .btn[type=submit]{background:var(--blue);color:white;flex:auto}
+@media(max-width:365px){.actions .btn{padding:9px;font-size:13px}.actions button svg{display:none}}
+@media(min-width:741px){
+ header{height:clamp(245px,21vw,290px)}
+ .collection{grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,36px);max-width:none}
+ .actions{margin-bottom:28px}
+ .order{margin-top:50px}
+}
+@media(min-width:910px){.actions .btn{padding:12px 21px;font-size:16px;gap:10px}.actions{gap:14px}h2{margin:24px 0 22px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <g id="knot" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round">
+    <path d="M18 1 35 18 29.33 23.67 12.33 6.67 18 1ZM1 18 18 35 23.67 29.33 6.67 12.33 1 18Z"/>
+    <path d="M1 12.33 12.33 1 35 23.67 23.67 35 1 12.33ZM1 23.67 23.67 1 35 12.33 12.33 35 1 23.67Z"/>
+    <path d="M6.67 12.33 12.33 6.67M23.67 29.33 29.33 23.67M6.67 23.67 12.33 29.33M23.67 6.67 29.33 12.33"/>
+  </g>
+  <g id="corner" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 36V17H22V9H9V22H17V3H36M1 3H5V7H1Z"/><path d="M26 6H34M6 26V34M26 23l3 3-3 3-3-3Z"/></g>
+  <path id="arrow" d="M2 10H18M12 4l6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
+  <path id="star" fill="currentColor" d="M0-13Q1-1 9 0Q1 1 0 13Q-1 1-9 0Q-1-1 0-13"/>
+</defs>
+</svg>
+<header>
+<svg class="silk" aria-hidden="true" viewBox="0 0 500 260" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="satin">
+  <stop stop-color="#103e93"/><stop offset=".16" stop-color="#347bcd"/><stop offset=".34" stop-color="#1155af"/><stop offset=".56" stop-color="#073274"/><stop offset=".78" stop-color="#428fde"/><stop offset="1" stop-color="#0b42a0"/>
+ </linearGradient>
+ <linearGradient id="fold" x2="0" y2="1">
+  <stop stop-color="#042e76"/><stop offset=".5" stop-color="#2068bf"/><stop offset="1" stop-color="#80c5ff"/>
+ </linearGradient>
+ <g id="cloth">
+  <path fill="url(#fold)" d="M-5 66C128 203 265 19 398 42Q479 52 464 120L448 201Q448 151 383 144C255 127 159 285-5 174Z"/>
+  <path d="M-5 162C147 263 274 98 388 131Q447 140 450 184M-5 155C147 256 274 91 388 124Q447 133 451 177" fill="none" stroke="#8cc9fc" opacity=".68" stroke-width="2"/>
+  <path fill="#093477" d="M464 115C479 35 381 9 304 87L277 153Q399 109 448 204Z"/>
+  <g transform="translate(0 4)">
+    <path d="M-5-26C181-9 238 231 452 105L430 199C199 334 122 71-5 92Z" fill="url(#satin)"/>
+    <path d="M-5 17C136 10 234 263 448 125C211 233 158 9-5 17M-5 67C132 49 240 317 436 172C208 297 159 41-5 67" fill="#b4e5ff" opacity=".24"/>
+    <path d="M0-16C181 1 235 241 449 115M-5 79C122 58 201 321 433 186M-5 74C122 53 201 316 434 181" fill="none" stroke="#9cd5ff" stroke-width="2"/>
+    <path d="M-5-9C171 6 231 249 448 122M-5 84C122 63 201 326 432 191M443 112L421 204M436 116L414 207" fill="none" stroke="#ffdf92" stroke-width="1.8"/>
+    <g color="#bfe8ff" opacity=".72">
+    <use href="#knot" transform="translate(19 38) rotate(15) scale(1.23) translate(-18 -18)"/>
+    <use href="#knot" transform="translate(86 68) rotate(31) scale(1.23) translate(-18 -18)"/>
+    <use href="#knot" transform="translate(147 110) rotate(36) scale(1.23) translate(-18 -18)"/>
+    <use href="#knot" transform="translate(209 151) rotate(31) scale(1.23) translate(-18 -18)"/>
+    <use href="#knot" transform="translate(278 179) rotate(12) scale(1.23) translate(-18 -18)"/>
+    <use href="#knot" transform="translate(349 181) rotate(-8) scale(1.23) translate(-18 -18)"/>
+    <use href="#knot" transform="translate(405 164) rotate(-21) scale(1.23) translate(-18 -18)"/>
+    </g>
+    <g fill="none" stroke="url(#satin)" stroke-width="2.6" stroke-linecap="round">
+    <path d="M451 106q18 -6 36 -21"/><path d="M450.05 110q18 -6 37 -20"/><path d="M449.1 114q18 -6 38 -19"/><path d="M448.15 118q18 -6 39 -19"/><path d="M447.2 122q18 -6 36 -18"/><path d="M446.25 126q18 -6 37 -18"/><path d="M445.3 130q18 -6 38 -17"/><path d="M444.35 134q18 -6 39 -16"/><path d="M443.4 138q18 -6 36 -16"/><path d="M442.45 142q18 -6 37 -15"/><path d="M441.5 146q18 -6 38 -15"/><path d="M440.55 150q18 -6 39 -14"/><path d="M439.6 154q18 -6 36 -13"/><path d="M438.65 158q18 -6 37 -13"/><path d="M437.7 162q18 -6 38 -12"/><path d="M436.75 166q18 -6 39 -12"/><path d="M435.8 170q18 -6 36 -11"/><path d="M434.85 174q18 -6 37 -10"/><path d="M433.9 178q18 -6 38 -10"/><path d="M432.95 182q18 -6 39 -9"/><path d="M432 186q18 -6 36 -9"/><path d="M431.05 190q18 -6 37 -8"/><path d="M430.1 194q18 -6 38 -7"/><path d="M429.15 198q18 -6 39 -7"/>
+    </g>
+  </g>
+ </g>
+</defs>
+<use href="#cloth"/>
+</svg>
+<svg class="silk right" aria-hidden="true" viewBox="0 0 500 260" preserveAspectRatio="none"><use href="#cloth" transform="translate(500 0) scale(-1 1)"/></svg>
+<span class="rule" aria-hidden="true"><svg viewBox="0 0 36 36"><use href="#knot"/></svg></span>
+<h1></h1><p></p>
+</header>
+<main>
+<div class="collection">
+<article>
+ <a class="scene wine"><svg class="sprig" viewBox="0 0 500 280" aria-hidden="true">
+<defs>
+ <g id="branch" stroke="currentColor" stroke-width="1.25" fill="none">
+  <path d="M156 237Q43 211 61 88M92 205Q63 161 99 105M60 146Q33 114 41 75M104 218Q128 222 155 201M67 170Q48 156 31 157"/>
+  <g fill="currentColor" stroke-width=".5">
+   <path id="leaf" d="M0 0Q-13-18 2-34Q9-11 0 0Z"/>
+   <use href="#leaf" transform="translate(61 114) rotate(18) scale(.68)" opacity=".88"/><use href="#leaf" transform="translate(41 97) rotate(-12) scale(.88)" opacity=".52"/><use href="#leaf" transform="translate(55 135) rotate(-33) scale(.88)" opacity=".88"/><use href="#leaf" transform="translate(71 180) rotate(-51) scale(.68)" opacity=".52"/><use href="#leaf" transform="translate(77 190) rotate(-79) scale(.88)" opacity=".88"/><use href="#leaf" transform="translate(81 166) rotate(41) scale(.88)" opacity=".52"/><use href="#leaf" transform="translate(88 145) rotate(62) scale(.68)" opacity=".88"/><use href="#leaf" transform="translate(108 220) rotate(-99) scale(.88)" opacity=".52"/><use href="#leaf" transform="translate(129 214) rotate(9) scale(.88)" opacity=".88"/><use href="#leaf" transform="translate(84 155) rotate(-6) scale(.68)" opacity=".52"/><use href="#leaf" transform="translate(64 138) rotate(32) scale(.88)" opacity=".88"/><use href="#leaf" transform="translate(91 128) rotate(16) scale(.88)" opacity=".52"/><use href="#leaf" transform="translate(100 205) rotate(40) scale(.68)" opacity=".88"/><use href="#leaf" transform="translate(123 226) rotate(-105) scale(.88)" opacity=".52"/><use href="#leaf" transform="translate(146 235) rotate(81) scale(.88)" opacity=".88"/>
+  </g>
+  <g id="petal"><path d="M0 0C-35 5-18-24-9-11Q-4-7 0 0Z" fill="#b65054"/><path d="M0 0-14-8M0 0-17-4"/></g>
+  <g id="flower"><use href="#petal" transform="rotate(0)"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/><circle r="5" fill="currentColor"/></g>
+  <use href="#flower" transform="translate(65 80) scale(.85)"/>
+  <use href="#flower" transform="translate(102 185) scale(.75)"/>
+  <use href="#flower" transform="translate(99 106) scale(.5)"/>
+  <g fill="currentColor"><circle cx="82" cy="55" r="2"/><circle cx="86" cy="89" r="2"/><circle cx="39" cy="155" r="3"/><circle cx="77" cy="221" r="3"/></g>
+ </g>
+</defs>
+<use href="#branch"/><use href="#branch" transform="translate(500 280) rotate(180)"/>
+<use href="#star" transform="translate(152 39) scale(.6)"/><use href="#star" transform="translate(352 235) scale(.65)"/>
+</svg><span class="envelope"><i class="letter"></i><i class="pocket"></i><i class="lid"></i><span class="seal"><svg viewBox="0 0 42 36" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="14" cy="21" r="11"/><circle cx="27" cy="21" r="11"/><path d="m21 5 4-4h5l4 4-6.5 6Z"/></svg></span></span><span class="frame" aria-hidden="true"><svg viewBox="0 0 36 36"><use href="#corner"/></svg><svg viewBox="0 0 36 36"><use href="#corner"/></svg><svg viewBox="0 0 36 36"><use href="#corner"/></svg><svg viewBox="0 0 36 36"><use href="#corner"/></svg></span></a>
+ <h2></h2>
+</article>
+<article>
+ <a class="scene night"><span class="stars"></span>
+<svg viewBox="0 0 60 60" class="moon" aria-hidden="true"><path d="M32 5A25 25 0 1 0 55 38 23 23 0 0 1 32 5" fill="#ffdf99"/><use href="#star" transform="translate(42 19) scale(.65)"/></svg>
+<span class="beam">
+<svg viewBox="-30 -36 60 72" aria-hidden="true"><path stroke="currentColor" stroke-width=".65" fill="none" d="M0-33 17 0 0 33-17 0ZM-24 0H24M-12-12 12 12M12-12-12 12"/><use href="#star" transform="scale(1.65)" fill="currentColor"/></svg>
+</span><svg class="range" viewBox="0 0 500 140" preserveAspectRatio="none" aria-hidden="true">
+ <path fill="#587295" d="M0 50 78 32 155 67 199 57 215 65 231 61 251 73 322 49 367 64 445 28 500 19V140H0Z"/>
+ <path fill="#99a9b7" d="m263 69 59-20 32 11-28-4 13 10-20-11-18 12 10-10ZM126 69 199 57 175 67 191 60Z"/>
+ <path fill="#304d76" stroke="#a7a8a4" stroke-width=".7" d="M-1 32 38 44 52 41 86 58 101 55 138 71 164 73 211 88 249 90 289 76 321 80 353 60 373 58 403 43 414 47 483 12 501 20V145H-1Z"/>
+ <path fill="#172d52" d="M0 56 Q48 54 93 75T204 94Q295 109 370 70Q397 76 442 58T500 42V140H0Z"/>
+ <path fill="#101d39" stroke="#daaf6c" stroke-width=".8" d="M-1 68Q61 76 114 91Q231 111 327 92T501 53V145H-1Z"/>
+ <path fill="#09132b" d="M0 84Q79 88 149 103T347 99Q443 69 500 75V140H0Z"/>
+ <g fill="none" stroke="#e9bf73" stroke-width="1" opacity=".84">
+  <path id="cloud" d="M0 0H70Q84 0 84-7C84-15 71-15 71-9Q71-6 76-6M15-4H61C78-4 68-31 53-18Q51-15 55-13C59-10 63-13 60-15M54-9H35C24-9 23-19 33-19Q38-19 38-14L34-14M41-14C30-29 44-35 51-25M0 4H46M50 4H63"/>
+  <use href="#cloud" transform="translate(500 23) scale(-1.2 1.2)"/>
+  <use href="#cloud" transform="translate(0 31) scale(.93)"/>
+  <use href="#cloud" transform="translate(350 49) scale(.55)"/>
+ </g>
+ <g transform="translate(250 91)" stroke="#ffdb94" stroke-width=".95" fill="#fbe1aa">
+  <path d="M-28 0-5-10H5L28 0V14Q0 18-28 14Z"/>
+  <path d="M-28 2H28M-28 11Q0 14 28 11M-5-10-7-13H7L5-10" stroke="#965e34" fill="none"/>
+  <path d="M-6 16V3H6V16" fill="#94502c"/><path d="M-3 16V5H3V16" fill="#ffce5a"/>
+  <path d="M0-14C-14-20 14-27 1-32" fill="none" opacity=".6"/>
+ </g>
+ <path fill="#f5c27e" opacity=".6" d="M248 107Q265 109 251 112T278 118Q230 116 245 112T248 107"/>
+</svg><span class="frame" aria-hidden="true"><svg viewBox="0 0 36 36"><use href="#corner"/></svg><svg viewBox="0 0 36 36"><use href="#corner"/></svg><svg viewBox="0 0 36 36"><use href="#corner"/></svg><svg viewBox="0 0 36 36"><use href="#corner"/></svg></span></a>
+ <h2></h2>
+</article>
+</div>
+<section class="order">
+<span class="rule" aria-hidden="true"><svg viewBox="0 0 36 36"><use href="#knot"/></svg></span>
+<h2></h2><p></p>
+<a class="btn" target="_blank" rel="noopener"><span></span><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#arrow"/></svg></a>
+</section>
+</main>
+<template id="buttons">
+ <div class="actions">
+  <a class="btn">Үзэх <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#arrow"/></svg></a>
+  <button class="btn" aria-haspopup="dialog">
+   <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="m2 18 1-5L14 2q1-1 2 0l2 2q1 1 0 2L7 17ZM12 4l4 4M3 13l4 4"/></svg>
+   Өөрийн нэрээр үзэх
+  </button>
+ </div>
+</template>
+<dialog aria-labelledby="preview-title">
+ <form method="get">
+  <h2 id="preview-title"></h2>
+  <label><span></span><input required name="n1" pattern=".*\S.*" autofocus></label>
+  <label><span></span><input name="n2"></label>
+  <label>Ёслолын өдөр (заавал биш)<input name="d" type="date"></label>
+  <div><button type="button" class="btn">Болих</button><button type="submit" class="btn">Үзэх <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#arrow"/></svg></button></div>
+ </form>
+</dialog>
+<script>
+const $ = selector => document.querySelector(selector);
+$('h1').textContent = CONFIG.title;
+$('header p').textContent = CONFIG.subtitle;
+$('.order h2').textContent = CONFIG.order;
+$('.order p').textContent = CONFIG.details;
+$('.order a').href = CONFIG.url;
+$('.order a span').textContent = CONFIG.contact;
+
+const dialog = $('dialog'), form = $('form');
+$('button[type=button]').onclick = () => dialog.close();
+document.querySelectorAll('article').forEach((article,index)=>{
+  const card = CONFIG.cards[index];
+  article.append($('#buttons').content.cloneNode(true));
+  article.querySelector('h2').textContent = card.title;
+  article.querySelector('.scene').setAttribute('aria-label',card.title);
+  article.querySelectorAll('a').forEach(a=>a.href = card.path);
+  article.querySelector('button').onclick = ()=>{
+    form.reset();
+    form.action = card.path;
+    $('#preview-title').textContent = card.title;
+    card.fields.forEach((name,i)=>{
+      const input = form.elements['n'+(i+1)];
+      input.previousElementSibling.textContent = name;
+      input.maxLength = card.limit;
+    });
+    dialog.showModal();
+  };
+});
+</script>
+<script>
+/* Зочны тоолуур — хувь хүнийг танихгүй (нэр, утас, IP, cookie хадгалахгүй). Эх: Vault/Ажлууд/Зочны тоолуур. Гараар бүү зас — build-count.py urilga-khadag. Утас/газрын зураг дарахад dkCount('call'|'map'). */
+(function (site, url, key) {var ls=null;try { ls=window.localStorage; } catch (e) { ls=null; }function get(k) { try { return ls?ls.getItem(k):null; } catch (e) { return null; } }function put(k, v) { try { if (ls) { if (v===null) { ls.removeItem(k); } else { ls.setItem(k, v); } } } catch (e) {} }if (location.hash==='#nocount') { put('dk_nocount', '1'); }if (location.hash==='#count') { put('dk_nocount', null); }var off=!!navigator.webdriver||get('dk_nocount')==='1';function send(p) {if (off||!window.fetch) { return; }p.site=site;p.path=location.pathname;try {fetch(url+'/rest/v1/rpc/track_visit', {method:'POST',keepalive:true,headers:{ apikey:key, 'Content-Type':'application/json' },body:JSON.stringify({ p:p }) })['catch'](function () {});} catch (e) {}}window.dkCount=function (ev) { send({ ev:String(ev) }); };function view() {var d=new Date();var today=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();var k='dk_seen_'+site;var last=get(k);var ref=null;var src=null;put(k, today);try {var h=new URL(document.referrer).hostname;if (h&&h!==location.hostname) { ref=h; }} catch (e) { ref=null; }var m=/[?&]src=([A-Za-z0-9_-]{1,30})/.exec(location.search);if (m) { src=m[1].toLowerCase(); }send({ ref:ref, src:src, ft:last!==today, fe:!last,m:!!(window.matchMedia&&window.matchMedia('(pointer:coarse)').matches) });}if (document.readyState==='complete') { setTimeout(view, 1500); }else { window.addEventListener('load', function () { setTimeout(view, 1500); }); }})('urilga-khadag', 'https://ulbuiqvqosppaptqizmd.supabase.co', 'sb_publishable_gm6FPubWqPSuzAUhKy0Leg_4J-9vJM_');
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a||!window.dkCount)return;var h=a.getAttribute('href')||'';if(/^tel:/.test(h))window.dkCount('call');else if(/maps\.|\/maps|2gis|goo\.gl\/maps|maps\.app/.test(h))window.dkCount('map');});
+</script>
+</body>
+</html>
